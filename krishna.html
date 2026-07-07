@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+     #container{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        background-color:#731212;
+        align-items: center;
+        color:white;
+        height: 100vh;
+        
+        
+        
+     }
+     button{
+        padding:7px 15px 7px 15px;
+        width: 115px;
+        height:45px;
+        margin:5px;
+        border-radius: 7px;
+        border : 1px solid rgb(255, 136, 0);
+        color:white;
+        cursor: pointer;
+        
+     }
+     #radha{
+        background-color:black;
+     }
+      #junnu{
+        background-color: black;
+     }
+      #cow{
+        background-color: black;
+     }
+      #yashodha{
+        background-color: black;
+     }
+      #gopika{
+        background-color: black;
+     }
+     img{
+        width:300px;
+        height:300px;
+        border-radius: 10px;
+     }
+    </style>
+</head>
+<body>
+    <div id="container">
+      <h1 style="color: rgb(7, 7, 7);"> ** Welcome To Krishna's World **</h1>
+      <img id="krishna" src="https://i.pinimg.com/originals/b4/e3/55/b4e3559145a46d585397741e7b3aaba8.jpg"/>
+    <button id="radha" onclick="krishnaji('https://tse3.mm.bing.net/th/id/OIP.5ylE8HCJbunk_28LaozyegHaHa?pid=Api&P=0&h=180')">Radha</button>
+    <button id="junnu" onclick="krishnaji('https://tse2.mm.bing.net/th/id/OIP.CVOqD6CHpUdloU-vssjf4wHaQd?pid=Api&P=0&h=180')">Junnu</button>
+    <button id="cow" onclick="krishnaji('https://tse1.mm.bing.net/th/id/OIP.oE1Oqk6XxFne7MIXJTsosgHaE8?pid=Api&P=0&h=180')">cow</button>
+    <button id="yashodha" onclick="krishnaji('https://tse3.mm.bing.net/th/id/OIP.Sp3waixQJd_AkHvB65NuTQHaHa?pid=Api&P=0&h=180')">Yashoda</button>
+    <button id="gopika" onclick="krishnaji('https://tse3.mm.bing.net/th/id/OIP.I5Qt5ucYYTFm1U7oJkJhHQHaM9?pid=Api&P=0&h=180')">Gopika</button>
+    
+
+    </div>
+
+    <script>
+        function krishnaji(url){
+        let cur_item=  document.getElementById('krishna') 
+        cur_item.src=url
+         
+        }
+    </script>
+</body>
+</html>
